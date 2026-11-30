@@ -3,7 +3,7 @@
 --- !u!162 &1
 EditorUserSettings:
   m_ObjectHideFlags: 0
-  serializedVersion: 4
+  serializedVersion: 5
   m_ConfigSettings:
     QuickInstaller_com.unity.purchasing_installRecorded:
       value: 2550581500
@@ -11,14 +11,41 @@ EditorUserSettings:
     QuickInstaller_com.unity.services.levelplay_installRecorded:
       value: 2550581500
       flags: 0
+    QuickInstaller_com.unity.services.vivox_installRecorded:
+      value: 2550581500
+      flags: 0
     RecentlyUsedSceneGuid-0:
       value: 5a08575f5207595a0f5d59741173094444164f7d7d2a23317c7a4465bbe1646d
       flags: 0
     RecentlyUsedSceneGuid-1:
-      value: 5601065104575f595c0859724873084415164c7f2d7970622b7e4e66e6b16039
+      value: 0154035f54535d095c0f0f2415750f44424f417e7c7b7468282f4f6bb0b23661
       flags: 0
     RecentlyUsedSceneGuid-2:
-      value: 050704005650080f5f0f0e7740740e44434f4d7274707163747a4863b7e6636d
+      value: 01530c52560008585a5a087742220944144e1b727b7e72352e2f4d61e3b16d6c
+      flags: 0
+    RecentlyUsedSceneGuid-3:
+      value: 55065652530208025b0c087046215c4447154a7e752b72682e794b61e3e2316a
+      flags: 0
+    RecentlyUsedSceneGuid-4:
+      value: 5a05520300035d0b5c0c5b7343730f444315417d7a7171637b794430b0b7366e
+      flags: 0
+    RecentlyUsedSceneGuid-5:
+      value: 5601065104575f595c0859724873084415164c7f2d7970622b7e4e66e6b16039
+      flags: 0
+    RecentlyUsedSceneGuid-6:
+      value: 570050000156505e5d5c5a21147b5b44151548797f2b73687c711e36bab63161
+      flags: 0
+    RecentlyUsedSceneGuid-7:
+      value: 5408525e01010b09550d0f7b15225b444f4f1d28757c72367a714b35b6e1656f
+      flags: 0
+    RecentlyUsedSceneGuid-8:
+      value: 02010d54500d5f5e0b0b097014700744461641292f7e716579784a67bbe3606a
+      flags: 0
+    RecentlyUsedSceneGuid-9:
+      value: 5609555655055c5e0f5a557346260944474e1d7f282a2331297d4431e4e3616e
+      flags: 0
+    lightmappingBakingProfile:
+      value: 51
       flags: 0
     vcSharedLogLevel:
       value: 0d5e400f0650
@@ -40,3 +67,4 @@ EditorUserSettings:
   m_VCScanLocalPackagesOnConnect: 1
   m_ArtifactGarbageCollection: 1
   m_CompressAssetsOnImport: 1
+  m_VCAutoRevertUnchangedFiles: 0
