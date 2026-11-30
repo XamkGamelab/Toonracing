@@ -15,47 +15,16 @@
   <component name="ChangeListManager">
     <list default="true" id="b7a6e435-c7f1-4e3c-8a6f-9d1ac7090834" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.ToonRacing/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.ToonRacing/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/InputSystem_Actions.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/InputSystem_Actions.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/InputSystem_Actions.inputactions" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/InputSystem_Actions.inputactions" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/Cars/RallyCar_v01.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/Cars/RallyCar_v01.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/PickableItem.prefab" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/PickableItem.prefab.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/StartingPosition.prefab" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/StartingPosition.prefab.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/RallyCar_v02.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/RallyCar_v02.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/Cars/RallyCar_v02.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/Cars/RallyCar_v02.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Cars/TestCar.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Cars/TestCar.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Race/1.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Race/1.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Resources/Race/2.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Race/2.asset" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scenes/Game.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/Game.unity" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Car/CarController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Car/CarController.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Car/CarMultiplayerController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Car/CarMultiplayerController.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Dev/HelloWorldPlayer.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Dev/HelloWorldPlayer.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Dev/HelloworldManager.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Dev/HelloworldManager.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Dev/MultiplayerDebug.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Dev/MultiplayerDebug.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Dev/NetworkCommandLine.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Dev/NetworkCommandLine.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Dev/NetworkTransformTest.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Dev/NetworkTransformTest.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Dev/RPCTest.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Dev/RPCTest.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Dev/SpawnCar.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Dev/SpawnCar.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scripts/Game logic/DataManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Game logic/DataManager.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Game logic/GameManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Game logic/GameManager.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Game logic/NetworkCarSpawner.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Game logic/NetworkCarSpawner.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Game logic/PlayerController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Game logic/PlayerController.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scripts/Items/ItemEvent.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Items/ItemEvent.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scripts/Multiplayer/CreateAndJoinRooms.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Multiplayer/CreateAndJoinRooms.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scripts/Multiplayer/RaceManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Multiplayer/RaceManager.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Multiplayer/SpawnPlayers.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Multiplayer/SpawnPlayers.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Settings/PC_RPAsset.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Settings/PC_RPAsset.asset" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Settings/UniversalRenderPipelineGlobalSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Settings/UniversalRenderPipelineGlobalSettings.asset" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Packages/manifest.json" beforeDir="false" afterPath="$PROJECT_DIR$/Packages/manifest.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Packages/packages-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/Packages/packages-lock.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ProjectSettings/GraphicsSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/GraphicsSettings.asset" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ProjectSettings/MultiplayerManager.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/MultiplayerManager.asset" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ProjectSettings/Packages/com.unity.probuilder/Settings.json" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/Packages/com.unity.probuilder/Settings.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/UserSettings/EditorUserSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/EditorUserSettings.asset" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/UserSettings/HierarchyWindow.settings" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/HierarchyWindow.settings" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/UserSettings/Layouts/default-6000.dwlt" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/Layouts/default-6000.dwlt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -89,6 +58,7 @@
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Multiplayer/SpawnPlayers.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Scriptables/CarRaceSettings.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Library/PackageCache/com.unity.settings-manager@0b8638c5ce86/Editor/SettingsDictionary.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="mock:///Immediate Window" root0="FORCE_HIGHLIGHTING" />
   </component>
   <component name="McpProjectServerCommands">
     <commands />
@@ -97,61 +67,61 @@
   <component name="MetaFilesCheckinStateConfiguration" checkMetaFiles="true" />
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.2502932159562177" />
-      <entry key="MS500" value="2.566964162268258" />
-      <entry key="S2" value="4.599141523915721" />
-      <entry key="S5" value="5.959236072791179" />
-      <entry key="S10" value="7.623335265877218" />
-      <entry key="S30" value="10.418063902570552" />
-      <entry key="S60" value="11.686069871312018" />
-      <entry key="M2" value="12.690593153724453" />
-      <entry key="M5" value="16.290948489794047" />
-      <entry key="M10" value="26.747137025135974" />
-      <entry key="M15" value="39.1773722038872" />
-      <entry key="M30" value="78.40626315575679" />
-      <entry key="H1" value="157.2873374136156" />
-      <entry key="H2" value="297.4215676203628" />
-      <entry key="H4" value="528.408082209145" />
-      <entry key="D1" value="1592.9851226450382" />
-      <entry key="W1" value="2444.716917300144" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000091394577368" />
+      <entry key="S2" value="1.2849623427653565" />
+      <entry key="S5" value="3.488559734421535" />
+      <entry key="S10" value="6.2036832785226474" />
+      <entry key="S30" value="9.559801597938314" />
+      <entry key="S60" value="10.774999945197072" />
+      <entry key="M2" value="12.414779762903542" />
+      <entry key="M5" value="18.629393050580195" />
+      <entry key="M10" value="27.069864434006135" />
+      <entry key="M15" value="33.595490748129166" />
+      <entry key="M30" value="51.79427054548714" />
+      <entry key="H1" value="100.37216192998598" />
+      <entry key="H2" value="222.5798492523638" />
+      <entry key="H4" value="461.96745602566426" />
+      <entry key="D1" value="1643.1345781648765" />
+      <entry key="W1" value="2603.5847770204678" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="3.125282615537142E-28" />
-      <entry key="MS500" value="3.154843782208721E-6" />
-      <entry key="S2" value="0.04216654455561071" />
-      <entry key="S5" value="0.29540452544727924" />
-      <entry key="S10" value="0.647580515856258" />
-      <entry key="S30" value="1.2984544427627094" />
-      <entry key="S60" value="1.6032480919521754" />
-      <entry key="M2" value="1.9084720773837653" />
-      <entry key="M5" value="3.739329753653697" />
-      <entry key="M10" value="8.656919218340734" />
-      <entry key="M15" value="13.582975551820523" />
-      <entry key="M30" value="28.331729184466155" />
-      <entry key="H1" value="60.09940427087099" />
-      <entry key="H2" value="115.12289210953277" />
-      <entry key="H4" value="200.72473445602606" />
-      <entry key="D1" value="599.9728207215459" />
-      <entry key="W1" value="919.9172773804295" />
+      <entry key="MS100" value="1.6002894113961964E-51" />
+      <entry key="MS500" value="6.931699168431617E-11" />
+      <entry key="S2" value="0.0028854259076471255" />
+      <entry key="S5" value="0.09642331426613904" />
+      <entry key="S10" value="0.31515229041202647" />
+      <entry key="S30" value="0.844342140588135" />
+      <entry key="S60" value="1.2498165946449538" />
+      <entry key="M2" value="1.8701224617879002" />
+      <entry key="M5" value="4.072007439661723" />
+      <entry key="M10" value="6.772253642611777" />
+      <entry key="M15" value="8.947498842611667" />
+      <entry key="M30" value="16.263230908416038" />
+      <entry key="H1" value="35.674706080242906" />
+      <entry key="H2" value="82.8730338287958" />
+      <entry key="H4" value="172.55576239686513" />
+      <entry key="D1" value="615.5530332772141" />
+      <entry key="W1" value="976.2403040085502" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.1664904724731118" />
-      <entry key="MS500" value="2.529802618922553" />
-      <entry key="S2" value="4.615338826641398" />
-      <entry key="S5" value="6.216720576647591" />
-      <entry key="S10" value="8.231020670922904" />
-      <entry key="S30" value="11.689741533017683" />
-      <entry key="S60" value="13.271146308320077" />
-      <entry key="M2" value="14.586536614738552" />
-      <entry key="M5" value="20.017284800465006" />
-      <entry key="M10" value="35.38512627147013" />
-      <entry key="M15" value="52.73894774809884" />
-      <entry key="M30" value="106.71332616616709" />
-      <entry key="H1" value="217.3578501758876" />
-      <entry key="H2" value="412.5135578478073" />
-      <entry key="H4" value="729.1013146477042" />
-      <entry key="D1" value="2192.9392876536413" />
-      <entry key="W1" value="3364.6301932354036" />
+      <entry key="MS100" value="0.16266773193024167" />
+      <entry key="MS500" value="0.6954497914318162" />
+      <entry key="S2" value="1.1865297538687545" />
+      <entry key="S5" value="3.4668368378481667" />
+      <entry key="S10" value="6.397499157561891" />
+      <entry key="S30" value="10.328392164305177" />
+      <entry key="S60" value="11.976834214550973" />
+      <entry key="M2" value="14.254889737301566" />
+      <entry key="M5" value="22.68108799755091" />
+      <entry key="M10" value="33.82554428003372" />
+      <entry key="M15" value="42.527572156203526" />
+      <entry key="M30" value="68.04125137390774" />
+      <entry key="H1" value="136.0277698893329" />
+      <entry key="H2" value="305.429999887271" />
+      <entry key="H4" value="634.4968699003443" />
+      <entry key="D1" value="2258.6689372446413" />
+      <entry key="W1" value="3579.820897365267" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -165,11 +135,13 @@
   <component name="ProjectSessionTemplates">
     <option name="inlineTemplate">
       <template>
-        <option name="modeId" value="InlineAgent" />
+        <option name="ensembleEnabled" value="true" />
+        <option name="ensembleTierId" value="balance" />
+        <option name="modeId" value="Ask" />
         <option name="model">
           <model>
             <option name="modelType" value="builtin_id" />
-            <option name="modelValue" value="auto" />
+            <option name="modelValue" value="ensemble" />
           </model>
         </option>
         <option name="targetType" value="BACKGROUND" />
@@ -268,11 +240,11 @@
       </option>
       <method v="2" />
     </configuration>
-    <configuration name="Attach to Unity Editor" type="UNITY_DEBUG_RUN_CONFIGURATION" factoryName="Unity Debug" show_console_on_std_err="false" show_console_on_std_out="false" port="50000" address="localhost" useMixedMode="false">
+    <configuration name="Attach to Unity Editor" type="UNITY_DEBUG_RUN_CONFIGURATION" factoryName="Unity Debug" show_console_on_std_err="false" show_console_on_std_out="false" port="50000" address="localhost" useMixedMode="false" ignored-value-for-modified-check="5244">
       <option name="allowRunningInParallel" value="false" />
       <option name="coreClr" value="false" />
       <option name="listenPortForConnections" value="false" />
-      <option name="pid" />
+      <option name="pid" value="5244" />
       <option name="projectPathOnTarget" />
       <option name="selectedOptions">
         <list />
@@ -324,7 +296,8 @@
       <workItem from="1795529072550" duration="13479000" />
       <workItem from="1795545743586" duration="1843000" />
       <workItem from="1795607302316" duration="4894000" />
-      <workItem from="1795685028842" duration="2128000" />
+      <workItem from="1795685028842" duration="4561000" />
+      <workItem from="1796022479709" duration="11157000" />
     </task>
     <servers />
   </component>

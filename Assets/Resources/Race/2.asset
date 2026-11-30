@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c8d6c4fc7f506664f9be2306b6ae82c6, type: 3}
   m_Name: 2
   m_EditorClassIdentifier: Assembly-CSharp::CarRaceSettings
-  lightColor: {r: 0, g: 0, b: 0, a: 0}
-  shadowColor: {r: 0, g: 0, b: 0, a: 0}
+  lightColor: {r: 0.013602853, g: 0, b: 1, a: 1}
+  shadowColor: {r: 0.006881207, g: 0, b: 0.5849056, a: 1}

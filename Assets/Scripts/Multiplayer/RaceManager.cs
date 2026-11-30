@@ -1,5 +1,6 @@
 using System;
 using System.Collections;
+using System.Linq;
 using Car;
 using ExitGames.Client.Photon;
 using Items;
@@ -30,8 +31,11 @@ public class RaceManager : MonoBehaviour, IPunObservable, IOnEventCallback
     private float lastBytesOut;
     // Variables for the current track
     int checkpointsCount;
+    int lapsToComplete;
     // Private variables
     private CarController localPlayer;
+    private bool winnerAnnounceDelayStarted = false;
+    private bool isWinnerAnnounced = false;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -144,28 +148,10 @@ public class RaceManager : MonoBehaviour, IPunObservable, IOnEventCallback
         switch ((EventType)eventCode)
         {
             case EventType.PlayerHitCheckpoint:
-                // Handle checkpoint hit event
-                // 1. Get the player name, checkpoint index, and timestamp from the event data
-                var checkpointIndex = (int)data[1];
-                var timestamp = (double)data[2];
-                // 2. Get the player's data from the DataManager
-                var playerData = DataManager.Instance.GetPlayerData(senderId);
-                if (playerData == null)
-                    return;
-                // 3. Update the player's checkpoint index and laps elapsed (if applicable) in the DataManager
-                // Check that the checkpoint index is 1 greater than the previous checkpoint index to avoid cheating
-                if(playerData.previousCheckpointIndex + 1 == checkpointIndex)
-                    playerData.previousCheckpointIndex = checkpointIndex;
-                // If the checkpoint index is 0, it means the player has crossed the finish line and completed a lap
-                // Check if the player has completed the required number of checkpoints to complete a lap 
-                if (checkpointIndex == 0)
-                {
-                    if(playerData.previousCheckpointIndex == checkpointsCount)
-                        playerData.lapsElapsed++;
-                    //if(playerData)
-                }
-                // 4. Optional: Notify the UI to update the player's progress in the race
-                //PhotonNetwork.RaiseEvent((byte)itemEvent.eventType, )
+                OnPlayerHitCheckpoint(senderId, (int)data[0], (double)data[1]);
+                break;
+            case EventType.PlayerFinishedRace:
+                // Handle player finished race event
                 break;
             case EventType.ItemCollected:
                 // Handle item collection event
@@ -183,6 +169,66 @@ public class RaceManager : MonoBehaviour, IPunObservable, IOnEventCallback
         //var eventTime = itemEvent.timestamp;
     }
 
+    // This method is called only on the master client when a player hits a checkpoint.
+    private void OnPlayerHitCheckpoint(int playerId, int checkpointIndex, double timestamp)
+    {
+        // 1. Get the player's data from the DataManager
+        var playerData = DataManager.Instance.GetPlayerData(playerId);
+        if (playerData == null)
+            return;
+        // 3. Update the player's checkpoint index and laps elapsed (if applicable) in the DataManager
+        // If the checkpoint index is 0, it means the player has crossed the finish line and completed a lap
+        // Check if the player has completed the required number of checkpoints to complete a lap 
+        if (checkpointIndex == 0)
+        {
+            if(playerData.previousCheckpointIndex == checkpointsCount)
+                playerData.lapsElapsed++;
+            playerData.previousCheckpointIndex = 0;     // Reset the previous checkpoint index to 0 for the next lap
+            if(playerData.lapsElapsed >= lapsToComplete)
+            {
+                // Take the timestamp and save it to the player's data to record the finish time
+                DataManager.Instance.UpdatePlayerData(playerId, checkpointIndex, playerData.lapsElapsed);
+                DataManager.Instance.SetFinishTime(playerId, timestamp);
+                // Tell all players that this player has finished the race by sending a PlayerFinishedRace event
+                var raiseEventOptions = new RaiseEventOptions { Receivers = ReceiverGroup.All };
+                var eventData = new object[] {playerId, timestamp};
+                PhotonNetwork.RaiseEvent((byte)EventType.PlayerFinishedRace, eventData, raiseEventOptions, SendOptions.SendReliable);
+                // 5. Check if this player is the winner
+                // Add a delay before announcing the player as the winner to ensure that all players that are close to the finish line
+                // have had a chance to report their finish time. This is to avoid a situation where a player finishes the race but is not recognized as the winner because another player reported their finish time first.
+                // If the winner has already been announced, do not announce again
+                if(winnerAnnounceDelayStarted)
+                    return;
+                winnerAnnounceDelayStarted = true;
+                if(!isWinnerAnnounced)
+                    Invoke(nameof(AnnounceFinish), .5f);
+            }
+        }
+        // Check that the checkpoint index is 1 greater than the previous checkpoint index to avoid cheating
+        else if(playerData.previousCheckpointIndex + 1 == checkpointIndex)
+            playerData.previousCheckpointIndex = checkpointIndex;
+        // 4. Optional: Notify the UI to update the player's progress in the race
+    }
+    
+    // This method is called when the first event of a player crossing the finish line is received.
+    // It announces the winner to all players in the room.
+    // Delay the announcement to ensure that all players that are close to the finish line have had a chance to report their finish time.
+    private void AnnounceFinish()
+    {
+        // 1. Check which players have finished the race
+        var finishedPlayers = DataManager.Instance.GetAllPlayersData().FindAll(p => p.isFinished);
+        // If no players have finished the race, return
+        if (!finishedPlayers.Any())
+            return;
+        // 2. Check which player has the lowest finish time. The player with the lowest finish time is the winner.
+        var winner = finishedPlayers.OrderBy(p => p.finishTime).First();
+        // 3. Send a message to all players in the room announcing the winner. 
+        var raiseEventOptions = new RaiseEventOptions { Receivers = ReceiverGroup.All };
+        var eventData = new object[] {winner.playerID};
+        PhotonNetwork.RaiseEvent((byte)EventType.PlayerWonRace, eventData, raiseEventOptions, SendOptions.SendReliable);
+        isWinnerAnnounced = true;
+        
+    }
     public void OnPhotonMasterClientSwitched(Player newMasterClient)
     {
         Debug.Log($"RaceManager: Master client switched to {newMasterClient.NickName} (ID: {newMasterClient.UserId})");
@@ -225,6 +271,7 @@ public class RaceManager : MonoBehaviour, IPunObservable, IOnEventCallback
         }
     }
     
+    // This method is called when a player hits a checkpoint. It sends an event to the master client with the checkpoint index and the current timestamp.
     public void PlayerHitCheckpoint(string playerName, int checkpointIndex)
     {
         // Only the local player should send the event to avoid duplicate events being sent by all clients
@@ -236,7 +283,12 @@ public class RaceManager : MonoBehaviour, IPunObservable, IOnEventCallback
         var eventData = new object[] {checkpointIndex, eventTimestamp };
         PhotonNetwork.RaiseEvent((byte)EventType.PlayerHitCheckpoint, eventData, raiseEventOptions, SendOptions.SendReliable);
     }
-    
+
+    public string GetPlayerName(int playerID)
+    {
+        var player = PhotonNetwork.CurrentRoom.GetPlayer(playerID);
+        return player != null ? player.NickName : "Unknown Player";
+    }
     private void OnEnable()
     {
         PhotonNetwork.AddCallbackTarget(this);

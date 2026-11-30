@@ -4,6 +4,7 @@ using Photon.Pun;
 using Photon.Realtime;
 using UnityEngine;
 using ExitGames.Client.Photon;
+using Photon.Pun.UtilityScripts;
 using UnityEngine.SceneManagement;
 using Random = System.Random;
 
@@ -57,7 +58,9 @@ namespace Multiplayer
             // Set the player's name and color in the Photon player properties before creating the room
             SetPlayerParameters();
             PhotonNetwork.CreateRoom(createInputField.text);
-            DataManager.Instance.SetUserName(clientNameInputField.text);
+            var localPlayerID = PhotonNetwork.LocalPlayer.ActorNumber;
+            PhotonNetwork.LocalPlayer.NickName = clientNameInputField.text;
+            DataManager.Instance.SetUserName(localPlayerID, clientNameInputField.text);
             PhotonNetwork.AutomaticallySyncScene = true;
 
             // Subscribe to the OnStartButtonPressed event from PlayerListUIManager to start the game if 
@@ -80,8 +83,10 @@ namespace Multiplayer
             }
             // Set the player's name and color in the Photon player properties before joining the room
             //SetPlayerParameters();
-            DataManager.Instance.SetUserName(clientNameInputField.text);
-            DataManager.Instance.SetPlayerColor(UnityEngine.Random.ColorHSV());
+            var localPlayerID = PhotonNetwork.LocalPlayer.ActorNumber;
+            PhotonNetwork.LocalPlayer.NickName = clientNameInputField.text;
+            DataManager.Instance.SetUserName(localPlayerID, clientNameInputField.text);
+            DataManager.Instance.SetPlayerColor(localPlayerID, UnityEngine.Random.ColorHSV());
             PhotonNetwork.JoinRoom(joinInputField.text);
             PhotonNetwork.AutomaticallySyncScene = true;
             // Disable the start button for non-master clients
@@ -149,6 +154,7 @@ namespace Multiplayer
         {
             var playerColor = color ?? UnityEngine.Random.ColorHSV();
             var localName = name ?? clientNameInputField.text;
+            var localPlayerID = PhotonNetwork.LocalPlayer.ActorNumber;
             var colorHex = ColorUtility.ToHtmlStringRGBA(playerColor);
             // Set the player's name and color in the Photon player properties
             var customProperties = new ExitGames.Client.Photon.Hashtable
@@ -157,7 +163,7 @@ namespace Multiplayer
                 { "PlayerColor", colorHex }
             };
             // Save the player's name and color to the DataManager and to Photon network
-            DataManager.Instance.SetPlayerColor(playerColor);
+            DataManager.Instance.SetPlayerColor(localPlayerID, playerColor);
             PhotonNetwork.LocalPlayer.SetCustomProperties(customProperties);
         }
         

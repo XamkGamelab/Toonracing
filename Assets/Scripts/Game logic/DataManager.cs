@@ -1,6 +1,5 @@
 using System;
 using System.Collections.Generic;
-using Photon.Pun;
 using UnityEngine;
 
 public class UserData
@@ -10,15 +9,18 @@ public class UserData
     public Color playerColor;
     public int previousCheckpointIndex;
     public int lapsElapsed;
+    public double finishTime;
+    public bool isFinished;
     // Add other user data fields as needed
 }
 
 public class DataManager : MonoBehaviour
 {
     public static DataManager Instance { get; private set; }
-    private UserData userData;
+    //private UserData userData;
 
-    private List<UserData> otherPlayers;
+    private List<UserData> Players;
+    private List<UserData> RaceResults;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -33,40 +35,33 @@ public class DataManager : MonoBehaviour
             Destroy(this.gameObject);
             return;
         }
-        userData = new UserData();
-        otherPlayers = new List<UserData>();
+        //userData = new UserData();
+        Players = new List<UserData>();
     }
 
-    public void SetUserName(string userName)
+    public void SetUserName(int playerId, string userName)
     {
-        userData.userName = userName;
+        var player = GetUserData(playerId);
+        if (player == null) 
+            return;
+        player.userName = userName;
         PlayerPrefs.SetString("UserName", userName);
-        PhotonNetwork.NickName = userName;
-    }
-
-    public string GetUsername()
-    {
-        if (userData != null) 
-            return userData.userName;
-        userData = new UserData { userName = PlayerPrefs.GetString("UserName", "Player") };
-        return userData.userName;
     }
     
-    public void SetPlayerColor(Color color)
+    public void SetPlayerColor(int playerId, Color color)
     {
-        userData.playerColor = color;
+        var player = GetUserData(playerId);
+        if (player == null) 
+            return;
+        player.playerColor = color;
         PlayerPrefs.SetString("PlayerColor", ColorUtility.ToHtmlStringRGBA(color));
     }
     
-    public Color GetPlayerColor()
+    private UserData GetUserData(int playerId)
     {
-        if (userData != null) 
-            return userData.playerColor;
-        var colorHex = PlayerPrefs.GetString("PlayerColor", ColorUtility.ToHtmlStringRGBA(Color.white));
-        ColorUtility.TryParseHtmlString("#" + colorHex, out var color);
-        userData = new UserData { playerColor = color };
-        return userData.playerColor;
+        return Players.Find(p => p.playerID == playerId);
     }
+    
     public void AddPlayerData(int playerId, string playerName, Color playerColor)
     {
         var user = new UserData
@@ -75,37 +70,55 @@ public class DataManager : MonoBehaviour
             userName = playerName,
             playerColor = playerColor,
             previousCheckpointIndex = -1,
-            lapsElapsed = 0
+            lapsElapsed = 0,
+            finishTime = double.MaxValue, // Initialize finish time to a large value
+            isFinished = false
         };
-        otherPlayers.Add(user);
+        Players.Add(user);
     }
     
     public void UpdatePlayerData(int playerId, int checkpointIndex, int laps)
     {
-        var player = otherPlayers.Find(p => p.playerID == playerId);
+        var player = Players.Find(p => p.playerID == playerId);
+        // If the player is not found, we can create a new UserData object and add it to the list
         if(player == null)
+        {
             return;
+        }
         player.previousCheckpointIndex = checkpointIndex;
         player.lapsElapsed = laps;
     }
     
     public UserData GetPlayerData(int playerId)
     {
-        return otherPlayers.Find(p => p.playerID == playerId);
+        return Players.Find(p => p.playerID == playerId);
     }
     
+    public void SetFinishTime(int playerId, double finishTime)
+    {
+        var player = GetUserData(playerId);
+        if (player == null) 
+            return;
+        player.finishTime = finishTime;
+        player.isFinished = true;
+    }
     public void RemovePlayerData(int playerId)
     {
-        otherPlayers.RemoveAll(player => player.playerID == playerId);
+        Players.RemoveAll(player => player.playerID == playerId);
     }
 
     public void ClearOthersPlayerData()
     {
-        otherPlayers.Clear();
+        Players.Clear();
     }
     
-    public List<UserData> GetOtherPlayersData()
+    public List<UserData> GetAllPlayersData()
     {
-        return otherPlayers;
+        return Players;
+    }
+    
+    public int GetFinishedAmount()
+    {
+        return Players.FindAll(p => p.isFinished).Count;
     }
 }
