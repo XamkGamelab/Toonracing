@@ -160,7 +160,7 @@ MonoBehaviour:
     positionVariation: {x: 1, y: 0}
     scaleVariation: 1
     rotationVariation: 180
-    enableRadialDistortion: 1
+    enableRadialDistortion: 0
     targetSizeDistortion: {x: 1, y: 1}
     distortionCurve:
       serializedVersion: 2
@@ -188,7 +188,7 @@ MonoBehaviour:
       m_RotationOrder: 4
     distortionRelativeToCenter: 0
     m_FallOff: 1
-    m_EdgeOffset: 0.272
+    m_EdgeOffset: 0.145
     m_SideCount: 6
     m_SdfRoundness: 0
     inverseSDF: 0
