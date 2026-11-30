@@ -15,14 +15,13 @@ public class SpawnPlayers : MonoBehaviour
         var spawnedPlayer = PhotonNetwork.Instantiate(playerPrefab.name, spawnPosition, Quaternion.Euler(0f, spawnRotation.y, 0f));
         spawnedPlayer.tag = "Player";
         // Set the player's userID to the PhotonNetwork.LocalPlayer.UserId. Used when crossing checkpoints and hitting objects
-        spawnedPlayer.gameObject.name = PhotonNetwork.LocalPlayer.UserId;
+        spawnedPlayer.gameObject.name = PhotonNetwork.LocalPlayer.NickName;
         var playerController = spawnedPlayer.GetComponent<CarController>();
         if (playerController)
         {
             // Disable controls for the local player until the race starts
             InputHandler.Instance.SetLocalPlayer(playerController);
             InputHandler.Instance.SetInputEnabled(false);
-            RaceManager.Instance.SetLocalPlayer(playerController);
         }
         else
         {

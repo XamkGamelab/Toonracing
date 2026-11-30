@@ -15,17 +15,18 @@
   <component name="ChangeListManager">
     <list default="true" id="b7a6e435-c7f1-4e3c-8a6f-9d1ac7090834" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.ToonRacing/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.ToonRacing/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/Cars/RallyCar_v02.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/Cars/RallyCar_v02.prefab" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Cars/TestCar.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Cars/TestCar.asset" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Race/1.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Race/1.asset" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Race/2.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Race/2.asset" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scenes/Game.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/Game.unity" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Game logic/CameraController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Game logic/CameraController.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scripts/Game logic/DataManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Game logic/DataManager.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scripts/Items/ItemEvent.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Items/ItemEvent.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scripts/Multiplayer/CreateAndJoinRooms.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Multiplayer/CreateAndJoinRooms.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scripts/Multiplayer/RaceManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Multiplayer/RaceManager.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Multiplayer/SpawnPlayers.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Multiplayer/SpawnPlayers.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Settings/UniversalRenderPipelineGlobalSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Settings/UniversalRenderPipelineGlobalSettings.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Packages/packages-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/Packages/packages-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ProjectSettings/Packages/com.unity.probuilder/Settings.json" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/Packages/com.unity.probuilder/Settings.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ProjectSettings/ProjectSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/ProjectSettings.asset" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/UserSettings/EditorUserSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/EditorUserSettings.asset" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/UserSettings/Layouts/default-6000.dwlt" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/Layouts/default-6000.dwlt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -45,8 +46,11 @@
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="HighlightingSettingsPerFile">
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/c5ae8a4eeb824526b5df2932bc2395e046ae00/3f/416aeb4b/IntPtr.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/d5ea965f39d74501b56f4006ef80da3421b600/28/d99b9db3/Transform.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/d5ea965f39d74501b56f4006ef80da3421b600/67/96b21a32/Random.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/d5ea965f39d74501b56f4006ef80da3421b600/74/45e57889/Component.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/d5ea965f39d74501b56f4006ef80da3421b600/7e/14bffc1e/Object.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/d5ea965f39d74501b56f4006ef80da3421b600/ab/404fb470/UnityEvent.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Resources/CarBaseSettings.asset" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Resources/Cars/TestCar Multiplayer.asset" root0="FORCE_HIGHLIGHTING" />
@@ -58,6 +62,7 @@
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Multiplayer/SpawnPlayers.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Scriptables/CarRaceSettings.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Library/PackageCache/com.unity.settings-manager@0b8638c5ce86/Editor/SettingsDictionary.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Library/PackageCache/com.unity.ugui@23caec89ae27/Runtime/TMP/TMP_InputField.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="mock:///Immediate Window" root0="FORCE_HIGHLIGHTING" />
   </component>
   <component name="McpProjectServerCommands">
@@ -67,61 +72,61 @@
   <component name="MetaFilesCheckinStateConfiguration" checkMetaFiles="true" />
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0000091394577368" />
-      <entry key="S2" value="1.2849623427653565" />
-      <entry key="S5" value="3.488559734421535" />
-      <entry key="S10" value="6.2036832785226474" />
-      <entry key="S30" value="9.559801597938314" />
-      <entry key="S60" value="10.774999945197072" />
-      <entry key="M2" value="12.414779762903542" />
-      <entry key="M5" value="18.629393050580195" />
-      <entry key="M10" value="27.069864434006135" />
-      <entry key="M15" value="33.595490748129166" />
-      <entry key="M30" value="51.79427054548714" />
-      <entry key="H1" value="100.37216192998598" />
-      <entry key="H2" value="222.5798492523638" />
-      <entry key="H4" value="461.96745602566426" />
-      <entry key="D1" value="1643.1345781648765" />
-      <entry key="W1" value="2603.5847770204678" />
+      <entry key="MS100" value="2.312641889125977E-62" />
+      <entry key="MS500" value="4.707839815825427E-13" />
+      <entry key="S2" value="8.283338693639225E-4" />
+      <entry key="S5" value="0.05851701546698379" />
+      <entry key="S10" value="0.24190563762391182" />
+      <entry key="S30" value="0.6876499676681094" />
+      <entry key="S60" value="1.6628666532180343" />
+      <entry key="M2" value="4.184644963216606" />
+      <entry key="M5" value="8.697991013902463" />
+      <entry key="M10" value="11.891994542070186" />
+      <entry key="M15" value="13.973801757396956" />
+      <entry key="M30" value="20.851898863064143" />
+      <entry key="H1" value="42.61438266617859" />
+      <entry key="H2" value="118.79922717040441" />
+      <entry key="H4" value="321.9761125790494" />
+      <entry key="D1" value="1564.4137841469687" />
+      <entry key="W1" value="2634.237079600031" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.6002894113961964E-51" />
-      <entry key="MS500" value="6.931699168431617E-11" />
-      <entry key="S2" value="0.0028854259076471255" />
-      <entry key="S5" value="0.09642331426613904" />
-      <entry key="S10" value="0.31515229041202647" />
-      <entry key="S30" value="0.844342140588135" />
-      <entry key="S60" value="1.2498165946449538" />
-      <entry key="M2" value="1.8701224617879002" />
-      <entry key="M5" value="4.072007439661723" />
-      <entry key="M10" value="6.772253642611777" />
-      <entry key="M15" value="8.947498842611667" />
-      <entry key="M30" value="16.263230908416038" />
-      <entry key="H1" value="35.674706080242906" />
-      <entry key="H2" value="82.8730338287958" />
-      <entry key="H4" value="172.55576239686513" />
-      <entry key="D1" value="615.5530332772141" />
-      <entry key="W1" value="976.2403040085502" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000000000029223" />
+      <entry key="S2" value="1.001307475836893" />
+      <entry key="S5" value="1.070238215408636" />
+      <entry key="S10" value="1.2650253924016415" />
+      <entry key="S30" value="1.6500489648180072" />
+      <entry key="S60" value="1.8895550911516619" />
+      <entry key="M2" value="2.221006178965105" />
+      <entry key="M5" value="3.2282856553513404" />
+      <entry key="M10" value="5.123596393950786" />
+      <entry key="M15" value="6.9935098621202485" />
+      <entry key="M30" value="13.01033719866044" />
+      <entry key="H1" value="26.651238990767386" />
+      <entry key="H2" value="61.32472269927641" />
+      <entry key="H4" value="141.98843247390468" />
+      <entry key="D1" value="612.8834372429768" />
+      <entry key="W1" value="1015.5605255673419" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.16266773193024167" />
-      <entry key="MS500" value="0.6954497914318162" />
-      <entry key="S2" value="1.1865297538687545" />
-      <entry key="S5" value="3.4668368378481667" />
-      <entry key="S10" value="6.397499157561891" />
-      <entry key="S30" value="10.328392164305177" />
-      <entry key="S60" value="11.976834214550973" />
-      <entry key="M2" value="14.254889737301566" />
-      <entry key="M5" value="22.68108799755091" />
-      <entry key="M10" value="33.82554428003372" />
-      <entry key="M15" value="42.527572156203526" />
-      <entry key="M30" value="68.04125137390774" />
-      <entry key="H1" value="136.0277698893329" />
-      <entry key="H2" value="305.429999887271" />
-      <entry key="H4" value="634.4968699003443" />
-      <entry key="D1" value="2258.6689372446413" />
-      <entry key="W1" value="3579.820897365267" />
+      <entry key="MS100" value="6.011447330785724E-4" />
+      <entry key="MS500" value="0.22687978883030868" />
+      <entry key="S2" value="0.6917920293847073" />
+      <entry key="S5" value="0.9781774158561023" />
+      <entry key="S10" value="1.410018916631389" />
+      <entry key="S30" value="2.2909265320318233" />
+      <entry key="S60" value="3.5205426491470604" />
+      <entry key="M2" value="6.3800386164391325" />
+      <entry key="M5" value="11.905390535571529" />
+      <entry key="M10" value="16.998490232568102" />
+      <entry key="M15" value="20.952171965602908" />
+      <entry key="M30" value="33.84856465633614" />
+      <entry key="H1" value="69.25169666280424" />
+      <entry key="H2" value="180.10763070331313" />
+      <entry key="H4" value="463.94388435828915" />
+      <entry key="D1" value="2177.279087020666" />
+      <entry key="W1" value="3649.7933185940387" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -240,11 +245,11 @@
       </option>
       <method v="2" />
     </configuration>
-    <configuration name="Attach to Unity Editor" type="UNITY_DEBUG_RUN_CONFIGURATION" factoryName="Unity Debug" show_console_on_std_err="false" show_console_on_std_out="false" port="50000" address="localhost" useMixedMode="false" ignored-value-for-modified-check="5244">
+    <configuration name="Attach to Unity Editor" type="UNITY_DEBUG_RUN_CONFIGURATION" factoryName="Unity Debug" show_console_on_std_err="false" show_console_on_std_out="false" port="50000" address="localhost" useMixedMode="false" ignored-value-for-modified-check="86276">
       <option name="allowRunningInParallel" value="false" />
       <option name="coreClr" value="false" />
       <option name="listenPortForConnections" value="false" />
-      <option name="pid" value="5244" />
+      <option name="pid" value="86276" />
       <option name="projectPathOnTarget" />
       <option name="selectedOptions">
         <list />
@@ -297,7 +302,7 @@
       <workItem from="1795545743586" duration="1843000" />
       <workItem from="1795607302316" duration="4894000" />
       <workItem from="1795685028842" duration="4561000" />
-      <workItem from="1796022479709" duration="11157000" />
+      <workItem from="1796022479709" duration="21901000" />
     </task>
     <servers />
   </component>
@@ -368,6 +373,19 @@
             </endOffsets>
           </properties>
           <option name="timeStamp" value="25" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="DotNet Breakpoints">
+          <url>file://$PROJECT_DIR$/Assets/Scripts/Game logic/DataManager.cs</url>
+          <line>48</line>
+          <properties documentPath="C:\Users\tuorp\Desktop\Unity\Toonracing\Assets\Scripts\Game logic\DataManager.cs" containingFunctionPresentation="Method 'SetUserName'">
+            <startOffsets>
+              <option value="1427" />
+            </startOffsets>
+            <endOffsets>
+              <option value="1471" />
+            </endOffsets>
+          </properties>
+          <option name="timeStamp" value="38" />
         </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>

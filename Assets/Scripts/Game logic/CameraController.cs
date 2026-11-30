@@ -63,4 +63,5 @@ public class CameraController : MonoBehaviour
             PlayerOutsideCamera.Target.TrackingTarget = playerTransform;
         isPlayerSet = true;
     }
+    
 }

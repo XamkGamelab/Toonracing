@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using UnityEngine;
 
+[Serializable]
 public class UserData
 {
     public string userName;
@@ -19,8 +20,8 @@ public class DataManager : MonoBehaviour
     public static DataManager Instance { get; private set; }
     //private UserData userData;
 
-    private List<UserData> Players;
-    private List<UserData> RaceResults;
+    [SerializeField] private List<UserData> Players;
+    [SerializeField] private List<UserData> RaceResults;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -43,9 +44,17 @@ public class DataManager : MonoBehaviour
     {
         var player = GetUserData(playerId);
         if (player == null) 
-            return;
+            AddPlayerData(playerId, userName, Color.black); // Default color if not set
         player.userName = userName;
         PlayerPrefs.SetString("UserName", userName);
+    }
+    
+    public void SetUserID(string name, int playerId)
+    {
+        var player = Players.Find(p => p.userName == name);
+        if (player == null)
+            return;
+        player.playerID = playerId;
     }
     
     public void SetPlayerColor(int playerId, Color color)

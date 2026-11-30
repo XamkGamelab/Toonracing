@@ -5,7 +5,9 @@ using Photon.Realtime;
 using UnityEngine;
 using ExitGames.Client.Photon;
 using Photon.Pun.UtilityScripts;
+using Unity.VisualScripting;
 using UnityEngine.SceneManagement;
+using ColorUtility = UnityEngine.ColorUtility;
 using Random = System.Random;
 
 namespace Multiplayer
@@ -41,7 +43,7 @@ namespace Multiplayer
         }
 
 
-
+        // When create button is pressed
         public void OnCreateRoom()
         {
             Debug.Log("Create room button pressed");
@@ -56,19 +58,18 @@ namespace Multiplayer
                 return;
             }
             // Set the player's name and color in the Photon player properties before creating the room
-            SetPlayerParameters();
+            //SetPlayerParameters();
             PhotonNetwork.CreateRoom(createInputField.text);
-            var localPlayerID = PhotonNetwork.LocalPlayer.ActorNumber;
-            PhotonNetwork.LocalPlayer.NickName = clientNameInputField.text;
-            DataManager.Instance.SetUserName(localPlayerID, clientNameInputField.text);
+            PlayerPrefs.SetString("UserName", clientNameInputField.text);
             PhotonNetwork.AutomaticallySyncScene = true;
-
+            PhotonNetwork.LocalPlayer.NickName = clientNameInputField.text;
             // Subscribe to the OnStartButtonPressed event from PlayerListUIManager to start the game if 
             // the local player is the master client
             if (playerListUIManager)
                 playerListUIManager.OnStartButtonPressed += StartGame;
         }
     
+        // When join button is pressed
         public void OnJoinRoom()
         {
             if(string.IsNullOrEmpty(joinInputField.text))
@@ -85,8 +86,8 @@ namespace Multiplayer
             //SetPlayerParameters();
             var localPlayerID = PhotonNetwork.LocalPlayer.ActorNumber;
             PhotonNetwork.LocalPlayer.NickName = clientNameInputField.text;
-            DataManager.Instance.SetUserName(localPlayerID, clientNameInputField.text);
-            DataManager.Instance.SetPlayerColor(localPlayerID, UnityEngine.Random.ColorHSV());
+            DataManager.Instance.AddPlayerData(localPlayerID, clientNameInputField.text, UnityEngine.Random.ColorHSV());
+            PlayerPrefs.SetString("UserName", clientNameInputField.text);
             PhotonNetwork.JoinRoom(joinInputField.text);
             PhotonNetwork.AutomaticallySyncScene = true;
             // Disable the start button for non-master clients
@@ -107,15 +108,15 @@ namespace Multiplayer
             {
                 var playerName = player.UserId;
                 Color playerColor;
-                // Get the player's name and color from their custom properties
-                playerName = player.NickName;
+                // Add the player's data to the DataManager
+                DataManager.Instance.AddPlayerData(player.ActorNumber, player.NickName, UnityEngine.Random.ColorHSV());
                 if (player.CustomProperties.ContainsKey("PlayerColor"))
                     ColorUtility.TryParseHtmlString($"#{player.CustomProperties["PlayerColor"]}", out playerColor);
                 else
                     playerColor = UnityEngine.Random.ColorHSV();
                 // Invoke the OnPlayerJoinedRoom event to update the UI with the player's name and color
                 // Todo Check if this makes player appear twice 
-                OnPlayerJoinedRoom?.Invoke(playerName, player.UserId, playerColor);  
+                OnPlayerJoinedRoom?.Invoke(player.NickName, player.UserId, playerColor);  
             }
         }
         

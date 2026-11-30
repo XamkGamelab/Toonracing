@@ -2,13 +2,12 @@ namespace Items
 {
     public enum EventType
     {
-        FinishLineCrossed,
         ItemCollected,
         StartRace,
         PlayerJoinedRoom,
         PlayerHitCheckpoint,
         PlayerFinishedRace,
-        PlayerWonRace,
+        PlayerWonRace
     }
 
     public class ItemEvent
