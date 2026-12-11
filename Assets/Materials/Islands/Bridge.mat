@@ -393,7 +393,7 @@ Material:
     - _Offset_Z: -0.3
     - _OutlineOverridden: 0
     - _OutlineVisible: 1
-    - _Outline_Width: 500
+    - _Outline_Width: 300
     - _PPDLodThreshold: 5
     - _PPDMaxSamples: 15
     - _PPDMinSamples: 5
