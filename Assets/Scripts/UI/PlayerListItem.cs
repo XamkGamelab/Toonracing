@@ -5,7 +5,7 @@ public class PlayerListItem : MonoBehaviour
 {
     [SerializeField] private TMPro.TextMeshProUGUI playerName;
     [SerializeField] private RawImage playerColor;
-    [SerializeField] private string playerID;
+    [SerializeField] private int playerID;
 
     public void SetPlayerColor(Color color)
     {
@@ -21,7 +21,7 @@ public class PlayerListItem : MonoBehaviour
         playerName.text = name;
     }
     
-    public void SetPlayerID(string id)
+    public void SetPlayerID(int id)
     {
         playerID = id;
     }

@@ -3,12 +3,7 @@ using ExitGames.Client.Photon;
 using Photon.Pun;
 using Photon.Realtime;
 using UnityEngine;
-using ExitGames.Client.Photon;
-using Photon.Pun.UtilityScripts;
-using Unity.VisualScripting;
-using UnityEngine.SceneManagement;
 using ColorUtility = UnityEngine.ColorUtility;
-using Random = System.Random;
 
 namespace Multiplayer
 {
@@ -25,7 +20,7 @@ namespace Multiplayer
         // Privates
         private PlayerListUIManager playerListUIManager;
         
-        public event Action<string, string, Color> OnPlayerJoinedRoom;
+        public event Action<string, int, Color> OnPlayerJoinedRoom;
         // Start is called once before the first execution of Update after the MonoBehaviour is created
         void Start()
         {
@@ -86,7 +81,7 @@ namespace Multiplayer
             //SetPlayerParameters();
             var localPlayerID = PhotonNetwork.LocalPlayer.ActorNumber;
             PhotonNetwork.LocalPlayer.NickName = clientNameInputField.text;
-            DataManager.Instance.AddPlayerData(localPlayerID, clientNameInputField.text, UnityEngine.Random.ColorHSV());
+            DataManager.Instance.AddPlayerData(clientNameInputField.text, localPlayerID, UnityEngine.Random.ColorHSV());
             PlayerPrefs.SetString("UserName", clientNameInputField.text);
             PhotonNetwork.JoinRoom(joinInputField.text);
             PhotonNetwork.AutomaticallySyncScene = true;
@@ -109,14 +104,14 @@ namespace Multiplayer
                 var playerName = player.UserId;
                 Color playerColor;
                 // Add the player's data to the DataManager
-                DataManager.Instance.AddPlayerData(player.ActorNumber, player.NickName, UnityEngine.Random.ColorHSV());
+                DataManager.Instance.AddPlayerData(player.NickName, player.ActorNumber, UnityEngine.Random.ColorHSV());
                 if (player.CustomProperties.ContainsKey("PlayerColor"))
                     ColorUtility.TryParseHtmlString($"#{player.CustomProperties["PlayerColor"]}", out playerColor);
                 else
                     playerColor = UnityEngine.Random.ColorHSV();
                 // Invoke the OnPlayerJoinedRoom event to update the UI with the player's name and color
                 // Todo Check if this makes player appear twice 
-                OnPlayerJoinedRoom?.Invoke(player.NickName, player.UserId, playerColor);  
+                OnPlayerJoinedRoom?.Invoke(player.NickName, player.ActorNumber, playerColor);  
             }
         }
         
@@ -131,14 +126,16 @@ namespace Multiplayer
         }
         
         // Photon callback registering 
-        private void OnEnable()
+        public override void OnEnable()
         {
+            base.OnEnable();
             PhotonNetwork.AddCallbackTarget(this);
         }
         
         // Photon callback unregistering
-        private void OnDisable()
+        public override void OnDisable()
         {
+            base.OnDisable();
             PhotonNetwork.RemoveCallbackTarget(this);
         }
         
@@ -148,7 +145,7 @@ namespace Multiplayer
         public override void OnPlayerEnteredRoom(Player newPlayer)
         { 
             ColorUtility.TryParseHtmlString((string)newPlayer.CustomProperties["PlayerColor"], out var playerColor);
-            OnPlayerJoinedRoom?.Invoke(newPlayer.NickName, newPlayer.UserId, playerColor);
+            OnPlayerJoinedRoom?.Invoke(newPlayer.NickName, Int16.Parse(newPlayer.UserId), playerColor);
         }
         
         private void SetPlayerParameters(string name = null, Color? color = null)

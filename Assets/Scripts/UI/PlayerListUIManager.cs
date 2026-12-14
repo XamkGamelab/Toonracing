@@ -28,7 +28,7 @@ public class PlayerListUIManager : MonoBehaviour
         }
     }
     
-    private void OnPlayerJoinedRoom(string playerName, string playerId, Color playerColor)
+    private void OnPlayerJoinedRoom(string playerName, int playerId, Color playerColor)
     {
         Debug.Log($"Player joined room: {playerName} with color {playerColor}");
         var newItem = Instantiate(playerListItemPrefab, playerListContainer);

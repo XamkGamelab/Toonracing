@@ -15,8 +15,8 @@ MonoBehaviour:
   carName: TestCar
   carPrefab: {fileID: 6371617652547469234, guid: c40ffe7ebfffe174e932daa122754938, type: 3}
   baseSettings: {fileID: 11400000, guid: 097e29ce622bbfb4a904ba1041742202, type: 2}
-  weightStat: 2
-  accelerationStat: 1
+  weightStat: 1
+  accelerationStat: 5
   topSpeedStat: 5
   handlingStat: 5
-  driveType: 2
+  driveType: 1

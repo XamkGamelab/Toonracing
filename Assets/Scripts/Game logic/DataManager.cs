@@ -1,5 +1,7 @@
 using System;
 using System.Collections.Generic;
+using System.Reflection;
+using Multiplayer;
 using UnityEngine;
 
 [Serializable]
@@ -9,10 +11,47 @@ public class UserData
     public int playerID;
     public Color playerColor;
     public int previousCheckpointIndex;
+    public double previousCheckpointHitTime; // Timestamp of the last checkpoint hit
     public int lapsElapsed;
     public double finishTime;
     public bool isFinished;
     // Add other user data fields as needed
+    
+    private static readonly FieldInfo[] InstanceFields = typeof(UserData)
+        .GetFields(BindingFlags.Public | BindingFlags.Instance);
+    
+    public UserData(UserData source)
+    {
+        if(source == null)
+            return;
+        userName = source.userName;
+        playerID = source.playerID;
+        playerColor = source.playerColor;
+        previousCheckpointIndex = source.previousCheckpointIndex;
+        previousCheckpointHitTime = source.previousCheckpointHitTime;
+        lapsElapsed = source.lapsElapsed;
+        finishTime = source.finishTime;
+        isFinished = source.isFinished;
+    }
+
+    public UserData()
+    {
+        
+    }
+    public UserData Clone()
+    {
+        return new UserData(this);
+    }
+    
+    public void CopyFieldsFrom(UserData source)
+    {
+        if (source == null) return;
+
+        foreach (var field in InstanceFields)
+        {
+            field.SetValue(this, field.GetValue(source));
+        }
+    }
 }
 
 public class DataManager : MonoBehaviour
@@ -22,8 +61,8 @@ public class DataManager : MonoBehaviour
 
     [SerializeField] private List<UserData> Players;
     [SerializeField] private List<UserData> RaceResults;
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    
+    private void Awake()
     {
         // Singleton pattern to ensure only one instance of DataManager exists
         if (Instance == null)
@@ -36,15 +75,25 @@ public class DataManager : MonoBehaviour
             Destroy(this.gameObject);
             return;
         }
+    }
+    
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    void Start()
+    {
         //userData = new UserData();
         Players = new List<UserData>();
+        var candJRoom = FindAnyObjectByType<CreateAndJoinRooms>();
+        if(candJRoom != null)
+        {
+            candJRoom.OnPlayerJoinedRoom += AddPlayerData;
+        }
     }
 
     public void SetUserName(int playerId, string userName)
     {
         var player = GetUserData(playerId);
         if (player == null) 
-            AddPlayerData(playerId, userName, Color.black); // Default color if not set
+            AddPlayerData(userName, playerId, Color.black); // Default color if not set
         player.userName = userName;
         PlayerPrefs.SetString("UserName", userName);
     }
@@ -71,7 +120,7 @@ public class DataManager : MonoBehaviour
         return Players.Find(p => p.playerID == playerId);
     }
     
-    public void AddPlayerData(int playerId, string playerName, Color playerColor)
+    public void AddPlayerData(string playerName, int playerId, Color playerColor)
     {
         var user = new UserData
         {
@@ -88,7 +137,8 @@ public class DataManager : MonoBehaviour
     
     public void UpdatePlayerData(int playerId, int checkpointIndex, int laps)
     {
-        var player = Players.Find(p => p.playerID == playerId);
+        // Find the player in the list
+        var player = GetPlayerData(playerId);
         // If the player is not found, we can create a new UserData object and add it to the list
         if(player == null)
         {
@@ -97,7 +147,20 @@ public class DataManager : MonoBehaviour
         player.previousCheckpointIndex = checkpointIndex;
         player.lapsElapsed = laps;
     }
-    
+
+    public void UpdatePlayerData(UserData data)
+    {
+        // Find the player in the list
+        var player = GetPlayerData(data.playerID);
+        if(player == null)
+        {
+            // If the player is not found, we can create a new UserData object and add it to the list
+            Players.Add(data.Clone());
+            return;
+        }
+        player.CopyFieldsFrom(data);
+    }
+
     public UserData GetPlayerData(int playerId)
     {
         return Players.Find(p => p.playerID == playerId);

@@ -119,11 +119,11 @@ WheelCollider:
     m_AsymptoteValue: 0.5
     m_Stiffness: 1
   m_SidewaysFriction:
-    m_ExtremumSlip: 0.4
-    m_ExtremumValue: 1
-    m_AsymptoteSlip: 0.8
-    m_AsymptoteValue: 0.5
-    m_Stiffness: 0.5
+    m_ExtremumSlip: 1
+    m_ExtremumValue: 1.5
+    m_AsymptoteSlip: 1
+    m_AsymptoteValue: 1
+    m_Stiffness: 1
   m_IncludeLayers:
     serializedVersion: 2
     m_Bits: 0
@@ -190,11 +190,11 @@ WheelCollider:
     m_AsymptoteValue: 0.5
     m_Stiffness: 1
   m_SidewaysFriction:
-    m_ExtremumSlip: 0.4
-    m_ExtremumValue: 1
-    m_AsymptoteSlip: 0.8
-    m_AsymptoteValue: 0.5
-    m_Stiffness: 0.5
+    m_ExtremumSlip: 1
+    m_ExtremumValue: 1.5
+    m_AsymptoteSlip: 1
+    m_AsymptoteValue: 1
+    m_Stiffness: 1
   m_IncludeLayers:
     serializedVersion: 2
     m_Bits: 0
@@ -204,6 +204,39 @@ WheelCollider:
   m_LayerOverridePriority: 0
   m_Enabled: 1
   m_ProvidesContacts: 0
+--- !u!1 &2351251667410071950
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6632160893847772481}
+  m_Layer: 0
+  m_Name: VirtualCameras
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6632160893847772481
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2351251667410071950}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.000000021855694, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 808147135026755586}
+  - {fileID: 6852422279488141358}
+  m_Father: {fileID: 5396418135635132973}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2397011536170189790
 GameObject:
   m_ObjectHideFlags: 0
@@ -309,6 +342,108 @@ Transform:
   - {fileID: 154252282469637513}
   m_Father: {fileID: 5396418135635132973}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &3838967984136546416
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 808147135026755586}
+  - component: {fileID: 2218361643694359144}
+  - component: {fileID: 4226097307569904973}
+  m_Layer: 0
+  m_Name: RaceCamera
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &808147135026755586
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3838967984136546416}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.000000021855694, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 4.5000005, z: -13}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 6632160893847772481}
+  m_LocalEulerAnglesHint: {x: 0.06, y: 0, z: 0}
+--- !u!114 &2218361643694359144
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3838967984136546416}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f9dfa5b682dcd46bda6128250e975f58, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.Cinemachine::Unity.Cinemachine.CinemachineCamera
+  Priority:
+    Enabled: 0
+    m_Value: 0
+  OutputChannel: 1
+  StandbyUpdate: 2
+  m_StreamingVersion: 20241001
+  m_LegacyPriority: 0
+  Target:
+    TrackingTarget: {fileID: 8553766792116292616}
+    LookAtTarget: {fileID: 0}
+    CustomLookAtTarget: 0
+  Lens:
+    FieldOfView: 60.000004
+    OrthographicSize: 10
+    NearClipPlane: 0.1
+    FarClipPlane: 5000
+    Dutch: 0
+    ModeOverride: 0
+    PhysicalProperties:
+      GateFit: 2
+      SensorSize: {x: 21.946, y: 16.002}
+      LensShift: {x: 0, y: 0}
+      FocusDistance: 10
+      Iso: 200
+      ShutterSpeed: 0.005
+      Aperture: 16
+      BladeCount: 5
+      Curvature: {x: 2, y: 11}
+      BarrelClipping: 0.25
+      Anamorphism: 0
+  BlendHint: 0
+--- !u!114 &4226097307569904973
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3838967984136546416}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 625c14eee3ad46c99df7c7c891ef668a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.Cinemachine::Unity.Cinemachine.CinemachineThirdPersonFollow
+  Damping: {x: 1, y: 1, z: 1}
+  ShoulderOffset: {x: 0, y: 0, z: 0}
+  VerticalArmLength: 4.5
+  CameraSide: 0.5
+  CameraDistance: 13
+  AvoidObstacles:
+    Enabled: 0
+    CollisionFilter:
+      serializedVersion: 2
+      m_Bits: 1
+    IgnoreTag: 
+    CameraRadius: 0.2
+    DampingIntoCollision: 0
+    DampingFromCollision: 0.5
 --- !u!1 &5412038254364830827
 GameObject:
   m_ObjectHideFlags: 0
@@ -366,11 +501,11 @@ WheelCollider:
     m_AsymptoteValue: 0.5
     m_Stiffness: 1
   m_SidewaysFriction:
-    m_ExtremumSlip: 0.4
-    m_ExtremumValue: 1
-    m_AsymptoteSlip: 0.8
-    m_AsymptoteValue: 0.5
-    m_Stiffness: 0.5
+    m_ExtremumSlip: 1
+    m_ExtremumValue: 1.5
+    m_AsymptoteSlip: 1
+    m_AsymptoteValue: 1
+    m_Stiffness: 1
   m_IncludeLayers:
     serializedVersion: 2
     m_Bits: 0
@@ -380,6 +515,159 @@ WheelCollider:
   m_LayerOverridePriority: 0
   m_Enabled: 1
   m_ProvidesContacts: 0
+--- !u!1 &6413249693498728328
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6852422279488141358}
+  - component: {fileID: 3567661570346670956}
+  - component: {fileID: 7459192225086426885}
+  - component: {fileID: 3068380883124792325}
+  m_Layer: 0
+  m_Name: FinishCamera
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6852422279488141358
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6413249693498728328}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.0012330603, y: 0.99401134, z: -0.10868639, w: -0.0112771755}
+  m_LocalPosition: {x: 0.3522047, y: 3.43597, z: 15.520307}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 6632160893847772481}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3567661570346670956
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6413249693498728328}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f9dfa5b682dcd46bda6128250e975f58, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.Cinemachine::Unity.Cinemachine.CinemachineCamera
+  Priority:
+    Enabled: 0
+    m_Value: 0
+  OutputChannel: 1
+  StandbyUpdate: 2
+  m_StreamingVersion: 20241001
+  m_LegacyPriority: 0
+  Target:
+    TrackingTarget: {fileID: 8553766792116292616}
+    LookAtTarget: {fileID: 0}
+    CustomLookAtTarget: 0
+  Lens:
+    FieldOfView: 60.000004
+    OrthographicSize: 10
+    NearClipPlane: 0.1
+    FarClipPlane: 5000
+    Dutch: 0
+    ModeOverride: 0
+    PhysicalProperties:
+      GateFit: 2
+      SensorSize: {x: 21.946, y: 16.002}
+      LensShift: {x: 0, y: 0}
+      FocusDistance: 10
+      Iso: 200
+      ShutterSpeed: 0.005
+      Aperture: 16
+      BladeCount: 5
+      Curvature: {x: 2, y: 11}
+      BarrelClipping: 0.25
+      Anamorphism: 0
+  BlendHint: 0
+--- !u!114 &7459192225086426885
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6413249693498728328}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3b5d7c088409d9a40b7b09aa707777f8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.Cinemachine::Unity.Cinemachine.CinemachineOrbitalFollow
+  TargetOffset: {x: 0, y: 0, z: 0}
+  TrackerSettings:
+    BindingMode: 3
+    PositionDamping: {x: 1, y: 1, z: 1}
+    AngularDampingMode: 0
+    RotationDamping: {x: 1, y: 1, z: 1}
+    QuaternionDamping: 1
+  OrbitStyle: 0
+  Radius: 15.9
+  Orbits:
+    Top:
+      Radius: 2
+      Height: 5
+    Center:
+      Radius: 4
+      Height: 2.25
+    Bottom:
+      Radius: 2.5
+      Height: 0.1
+    SplineCurvature: 0.5
+  RecenteringTarget: 3
+  HorizontalAxis:
+    Value: -178.7
+    Center: 0
+    Range: {x: -180, y: 180}
+    Wrap: 1
+    Recentering:
+      Enabled: 0
+      Wait: 1
+      Time: 2
+    Restrictions: 0
+  VerticalAxis:
+    Value: 12.48
+    Center: 17.5
+    Range: {x: -10, y: 45}
+    Wrap: 0
+    Recentering:
+      Enabled: 0
+      Wait: 1
+      Time: 2
+    Restrictions: 0
+  RadialAxis:
+    Value: 1
+    Center: 1
+    Range: {x: 1, y: 1}
+    Wrap: 0
+    Recentering:
+      Enabled: 0
+      Wait: 1
+      Time: 2
+    Restrictions: 0
+--- !u!114 &3068380883124792325
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6413249693498728328}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e8b78ac948f05a46a6d8339a503172b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.Cinemachine::Unity.Cinemachine.CinemachineHardLookAt
+  LookAtOffset: {x: 0, y: 0, z: 0}
 --- !u!1 &6620565793779047276
 GameObject:
   m_ObjectHideFlags: 0
@@ -468,11 +756,11 @@ WheelCollider:
     m_AsymptoteValue: 0.5
     m_Stiffness: 1
   m_SidewaysFriction:
-    m_ExtremumSlip: 0.4
-    m_ExtremumValue: 1
-    m_AsymptoteSlip: 0.8
-    m_AsymptoteValue: 0.5
-    m_Stiffness: 0.5
+    m_ExtremumSlip: 1
+    m_ExtremumValue: 1.5
+    m_AsymptoteSlip: 1
+    m_AsymptoteValue: 1
+    m_Stiffness: 1
   m_IncludeLayers:
     serializedVersion: 2
     m_Bits: 0
@@ -628,15 +916,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 71930cfbc19c32f4489845e843e1b7fe, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -1.09969
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 71930cfbc19c32f4489845e843e1b7fe, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.54
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 71930cfbc19c32f4489845e843e1b7fe, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 1.77516
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 71930cfbc19c32f4489845e843e1b7fe, type: 3}
       propertyPath: m_LocalRotation.w
@@ -680,7 +968,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -7842263684934813981, guid: 71930cfbc19c32f4489845e843e1b7fe, type: 3}
       propertyPath: m_LocalRotation.w
-      value: -0.06723119
+      value: -0.0672312
       objectReference: {fileID: 0}
     - target: {fileID: -7842263684934813981, guid: 71930cfbc19c32f4489845e843e1b7fe, type: 3}
       propertyPath: m_LocalRotation.x
@@ -688,7 +976,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -7842263684934813981, guid: 71930cfbc19c32f4489845e843e1b7fe, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0.06723122
+      value: 0.06723123
       objectReference: {fileID: 0}
     - target: {fileID: -7842263684934813981, guid: 71930cfbc19c32f4489845e843e1b7fe, type: 3}
       propertyPath: m_LocalRotation.z
@@ -708,19 +996,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -7408939798962655414, guid: 71930cfbc19c32f4489845e843e1b7fe, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.06709031
+      value: 0.06709075
       objectReference: {fileID: 0}
     - target: {fileID: -7408939798962655414, guid: 71930cfbc19c32f4489845e843e1b7fe, type: 3}
       propertyPath: m_LocalRotation.x
-      value: -0.7039168
+      value: -0.7039167
       objectReference: {fileID: 0}
     - target: {fileID: -7408939798962655414, guid: 71930cfbc19c32f4489845e843e1b7fe, type: 3}
       propertyPath: m_LocalRotation.y
-      value: -0.067372315
+      value: -0.067371875
       objectReference: {fileID: 0}
     - target: {fileID: -7408939798962655414, guid: 71930cfbc19c32f4489845e843e1b7fe, type: 3}
       propertyPath: m_LocalRotation.z
-      value: -0.70388997
+      value: -0.70389
       objectReference: {fileID: 0}
     - target: {fileID: -6787390230270017150, guid: 71930cfbc19c32f4489845e843e1b7fe, type: 3}
       propertyPath: m_LocalPosition.x
@@ -776,15 +1064,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -4225184230261657205, guid: 71930cfbc19c32f4489845e843e1b7fe, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0.06723121
+      value: 0.06723123
       objectReference: {fileID: 0}
     - target: {fileID: -4225184230261657205, guid: 71930cfbc19c32f4489845e843e1b7fe, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0.7039033
+      value: 0.7039034
       objectReference: {fileID: 0}
     - target: {fileID: -4225184230261657205, guid: 71930cfbc19c32f4489845e843e1b7fe, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0.06723118
+      value: 0.0672312
       objectReference: {fileID: 0}
     - target: {fileID: -3245189568780204217, guid: 71930cfbc19c32f4489845e843e1b7fe, type: 3}
       propertyPath: m_LocalPosition.x
@@ -812,7 +1100,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -1743929110544207876, guid: 71930cfbc19c32f4489845e843e1b7fe, type: 3}
       propertyPath: m_LocalRotation.w
-      value: -0.09511173
+      value: -0.09511191
       objectReference: {fileID: 0}
     - target: {fileID: -1743929110544207876, guid: 71930cfbc19c32f4489845e843e1b7fe, type: 3}
       propertyPath: m_LocalRotation.x
@@ -820,7 +1108,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -1743929110544207876, guid: 71930cfbc19c32f4489845e843e1b7fe, type: 3}
       propertyPath: m_LocalRotation.y
-      value: -0.09250587
+      value: -0.092505716
       objectReference: {fileID: 0}
     - target: {fileID: -1743929110544207876, guid: 71930cfbc19c32f4489845e843e1b7fe, type: 3}
       propertyPath: m_LocalRotation.z
@@ -844,7 +1132,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -1387913822643048652, guid: 71930cfbc19c32f4489845e843e1b7fe, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0.09250588
+      value: 0.09250571
       objectReference: {fileID: 0}
     - target: {fileID: -1387913822643048652, guid: 71930cfbc19c32f4489845e843e1b7fe, type: 3}
       propertyPath: m_LocalRotation.y
@@ -852,7 +1140,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -1387913822643048652, guid: 71930cfbc19c32f4489845e843e1b7fe, type: 3}
       propertyPath: m_LocalRotation.z
-      value: -0.09511172
+      value: -0.0951119
       objectReference: {fileID: 0}
     - target: {fileID: -838676085620438472, guid: 71930cfbc19c32f4489845e843e1b7fe, type: 3}
       propertyPath: m_LocalPosition.x
@@ -868,7 +1156,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -838676085620438472, guid: 71930cfbc19c32f4489845e843e1b7fe, type: 3}
       propertyPath: m_LocalRotation.w
-      value: -0.097559534
+      value: -0.09755954
       objectReference: {fileID: 0}
     - target: {fileID: -838676085620438472, guid: 71930cfbc19c32f4489845e843e1b7fe, type: 3}
       propertyPath: m_LocalRotation.x
@@ -876,7 +1164,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -838676085620438472, guid: 71930cfbc19c32f4489845e843e1b7fe, type: 3}
       propertyPath: m_LocalRotation.y
-      value: -0.09755952
+      value: -0.09755953
       objectReference: {fileID: 0}
     - target: {fileID: -838676085620438472, guid: 71930cfbc19c32f4489845e843e1b7fe, type: 3}
       propertyPath: m_LocalRotation.z
@@ -928,19 +1216,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3697781223411200541, guid: 71930cfbc19c32f4489845e843e1b7fe, type: 3}
       propertyPath: m_LocalRotation.w
-      value: -0.70388997
+      value: -0.70389
       objectReference: {fileID: 0}
     - target: {fileID: 3697781223411200541, guid: 71930cfbc19c32f4489845e843e1b7fe, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0.0673723
+      value: 0.067371875
       objectReference: {fileID: 0}
     - target: {fileID: 3697781223411200541, guid: 71930cfbc19c32f4489845e843e1b7fe, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0.7039168
+      value: 0.7039167
       objectReference: {fileID: 0}
     - target: {fileID: 3697781223411200541, guid: 71930cfbc19c32f4489845e843e1b7fe, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0.067090295
+      value: 0.06709075
       objectReference: {fileID: 0}
     - target: {fileID: 5914661712164266159, guid: 71930cfbc19c32f4489845e843e1b7fe, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1012,6 +1300,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: 71930cfbc19c32f4489845e843e1b7fe, type: 3}
       insertIndex: 0
       addedObject: {fileID: 4176103470227607017}
+    - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: 71930cfbc19c32f4489845e843e1b7fe, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6632160893847772481}
     - targetCorrespondingSourceObject: {fileID: 4313394412196506062, guid: 71930cfbc19c32f4489845e843e1b7fe, type: 3}
       insertIndex: -1
       addedObject: {fileID: 585139852970294811}
@@ -1170,7 +1461,7 @@ MonoBehaviour:
   boostAccelerationDelta: 1000
   brakingForce: 2000
   maxTurningAngle: 35
-  steerSpeed: 100
+  steerSpeed: 200
   steerReleaseSpeed: 100
   coastingDrag: 1
   brakeBalance: 0.5
@@ -1183,6 +1474,8 @@ MonoBehaviour:
   jumpTimeout: 2
   slideVirtualRotation: 10
   slideTransitionTime: 2
+  drivingCamera: {fileID: 2218361643694359144}
+  finishCamera: {fileID: 3567661570346670956}
   currentMotorTorque: 0
   currentBrakingForce: 0
   currentSpeed: 0

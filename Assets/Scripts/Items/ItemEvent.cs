@@ -4,10 +4,10 @@ namespace Items
     {
         ItemCollected,
         StartRace,
-        PlayerJoinedRoom,
         PlayerHitCheckpoint,
         PlayerFinishedRace,
-        PlayerWonRace
+        PlayerWonRace,
+        PlayerListUpdated,
     }
 
     public class ItemEvent

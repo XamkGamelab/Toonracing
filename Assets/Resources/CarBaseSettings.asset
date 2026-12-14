@@ -12,14 +12,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1ee1daf4dbd627449b78a1c2f093e0da, type: 3}
   m_Name: CarBaseSettings
   m_EditorClassIdentifier: Assembly-CSharp::CarBaseSettings
-  brakeForce: 500
+  brakeForce: 1000
   maxSteeringAngle: 45
   jumpForce: 2500
   weightMultiplier: 1.1
-  accelerationMultiplier: 1.2
-  steerSpeedMultiplier: 0.3
+  accelerationMultiplier: 1.5
+  steerSpeedMultiplier: 1
   baseWeight: 1000
-  baseAccelerationForce: 50
-  baseSteerSpeed: 3
+  baseAccelerationForce: 1000
+  baseSteerSpeed: 5
   baseSteerReleaseSpeed: 0.4
-  baseMaxSpeed: 1.5
+  baseMaxSpeed: 30

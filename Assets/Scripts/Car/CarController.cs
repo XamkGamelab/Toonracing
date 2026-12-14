@@ -2,6 +2,7 @@ using System;
 using System.Collections;
 using System.Linq;
 using Scriptables;
+using Unity.Cinemachine;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -67,6 +68,10 @@ namespace Car
         [SerializeField] private float slideVirtualRotation = 10f;
         [SerializeField] private float slideTransitionTime = 2;
     
+        [Header("Virtual cameras")]
+        [SerializeField] private Unity.Cinemachine.CinemachineCamera drivingCamera;
+        [SerializeField] private Unity.Cinemachine.CinemachineCamera finishCamera;
+        
         [Header("Debug")]
         [SerializeField] private float currentMotorTorque;
         [SerializeField] private float currentBrakingForce;
@@ -445,7 +450,7 @@ namespace Car
             brakingForce = carSettings.baseSettings.brakeForce;
             maxTurningAngle = carSettings.baseSettings.maxSteeringAngle;
             // Get how fast the car can steer based on the car's handling stat and the base settings
-            var steerTime = carSettings.baseSettings.baseSteerSpeed - carSettings.baseSettings.steerSpeedMultiplier * (carSettings.handlingStat-1);
+            var steerTime = carSettings.baseSettings.baseSteerSpeed - (carSettings.baseSettings.steerSpeedMultiplier * (carSettings.handlingStat-1));
             var degPerSecond = (maxTurningAngle * 2f) / steerTime;
             steerSpeed = degPerSecond;
             var steerReleaseTime = carSettings.baseSettings.baseSteerReleaseSpeed;
@@ -517,6 +522,24 @@ namespace Car
         {
             rb.angularVelocity = angularVelocity;
         }
+        
+        public void CarFinishedRace()
+        {
+            // This method can be used to handle logic when the car finishes the race, such as stopping input and physics updates.
+            InputHandler.Instance.SetInputEnabled(false);
+            
+        }
+        
+        public CinemachineCamera GetDrivingCamera()
+        {
+            return drivingCamera;
+        }
+        
+        public CinemachineCamera GetFinishCamera()
+        {
+            return finishCamera;
+        }
+
         #endregion
 
         // Input system callbacks
