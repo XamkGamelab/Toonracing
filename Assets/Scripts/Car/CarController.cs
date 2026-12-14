@@ -32,8 +32,8 @@ namespace Car
         private Transform rlWheel;
         // Game object which holds the car model, used for power slide visualization
         [Header("Car transforms")]
-        [SerializeField]
-        private Transform carTransform;
+        [SerializeField] private Transform carTransform;
+        [SerializeField] private Renderer bodyRenderer;
 
         private enum GearSelect
         {
@@ -539,7 +539,7 @@ namespace Car
         {
             return finishCamera;
         }
-
+        
         #endregion
 
         // Input system callbacks

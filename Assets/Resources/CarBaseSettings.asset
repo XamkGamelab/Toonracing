@@ -19,7 +19,7 @@ MonoBehaviour:
   accelerationMultiplier: 1.5
   steerSpeedMultiplier: 1
   baseWeight: 1000
-  baseAccelerationForce: 1000
+  baseAccelerationForce: 1500
   baseSteerSpeed: 5
   baseSteerReleaseSpeed: 0.4
-  baseMaxSpeed: 30
+  baseMaxSpeed: 40

@@ -15,25 +15,39 @@
   <component name="ChangeListManager">
     <list default="true" id="b7a6e435-c7f1-4e3c-8a6f-9d1ac7090834" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.ToonRacing/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.ToonRacing/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/EasyRoads3D/Resources/Materials/crossings/crossing material.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/EasyRoads3D/Resources/Materials/crossings/crossing material.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/EasyRoads3D/Resources/Materials/roads/dirt material.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/EasyRoads3D/Resources/Materials/roads/dirt material.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/EasyRoads3D/Resources/Materials/roundabouts/roundabout 2 lane.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/EasyRoads3D/Resources/Materials/roundabouts/roundabout 2 lane.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/EasyRoads3D/Resources/Materials/surfaceMaterial.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/EasyRoads3D/Resources/Materials/surfaceMaterial.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/EasyRoads3D/SRP Support Packages/BUILT-IN.unitypackage.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/EasyRoads3D/SRP Support Packages/HDRP_10_3_2.unitypackage.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/EasyRoads3D/SRP Support Packages/HDRP_14_0_4.unitypackage.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/EasyRoads3D/SRP Support Packages/HDRP_17_0_3.unitypackage.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/EasyRoads3D/SRP Support Packages/HDRP_7_3_1.unitypackage.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/EasyRoads3D/SRP Support Packages/URP_12_1_6.unitypackage.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/EasyRoads3D/SRP Support Packages/URP_15_0_5.unitypackage.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/EasyRoads3D/SRP Support Packages/URP_16_0_5.unitypackage.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/EasyRoads3D/SRP Support Packages/URP_17_0_3.unitypackage.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/EasyRoads3D/SRP Support Packages/URP_17_2_0.unitypackage.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/EasyRoads3D/SRP Support Packages/URP_7_3_1.unityPackage.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Materials/Test 1.mat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Materials/Test 1.mat.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Materials/Test.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Materials/Test.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/Track/Checkpoint.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/Track/Checkpoint.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/Track/Goal.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/Track/Goal.prefab" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Resources/CarBaseSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/CarBaseSettings.asset" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Resources/Cars/TestCar.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/Cars/TestCar.asset" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Resources/RallyCar_v02.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Resources/RallyCar_v02.prefab" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scenes/Game.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/Game.unity" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scenes/PhotonLoading.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/PhotonLoading.unity" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scenes/Levels/Level 1.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/Levels/Level 1.unity" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scenes/PhotonLobby.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/PhotonLobby.unity" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scripts/Car/CarController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Car/CarController.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Game logic/CameraController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Game logic/CameraController.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Game logic/DataManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Game logic/DataManager.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Items/ItemEvent.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Items/ItemEvent.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scripts/Multiplayer/CreateAndJoinRooms.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Multiplayer/CreateAndJoinRooms.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Multiplayer/RaceManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Multiplayer/RaceManager.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Multiplayer/SpawnPlayers.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Multiplayer/SpawnPlayers.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/UI/PlayerListItem.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/UI/PlayerListItem.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/UI/PlayerListUIManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/UI/PlayerListUIManager.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/UI/RaceUiManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/UI/RaceUiManager.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Packages/manifest.json" beforeDir="false" afterPath="$PROJECT_DIR$/Packages/manifest.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Packages/packages-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/Packages/packages-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Scriptables/CarSettings.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Scriptables/CarSettings.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ProjectSettings/EditorBuildSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/EditorBuildSettings.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ProjectSettings/Packages/com.unity.probuilder/Settings.json" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/Packages/com.unity.probuilder/Settings.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/UserSettings/EditorUserSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/EditorUserSettings.asset" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/UserSettings/HierarchyWindow.settings" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/HierarchyWindow.settings" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/UserSettings/Layouts/CurrentMaximizeLayout.dwlt" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/Layouts/CurrentMaximizeLayout.dwlt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/UserSettings/Layouts/default-6000.dwlt" beforeDir="false" afterPath="$PROJECT_DIR$/UserSettings/Layouts/default-6000.dwlt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -72,6 +86,7 @@
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Multiplayer/SpawnPlayers.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Scriptables/CarRaceSettings.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Library/PackageCache/com.unity.settings-manager@0b8638c5ce86/Editor/SettingsDictionary.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Library/PackageCache/com.unity.toonshader@de04b96c09f9/Runtime/Shaders/UnityToon.shader" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Library/PackageCache/com.unity.ugui@23caec89ae27/Runtime/TMP/TMP_InputField.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="mock:///Immediate Window" root0="FORCE_HIGHLIGHTING" />
   </component>
@@ -82,61 +97,61 @@
   <component name="MetaFilesCheckinStateConfiguration" checkMetaFiles="true" />
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="3.701196734973714E-11" />
-      <entry key="MS500" value="0.014848935771663047" />
-      <entry key="S2" value="0.8372498382503429" />
-      <entry key="S5" value="2.097266344469558" />
-      <entry key="S10" value="2.8862325121609196" />
-      <entry key="S30" value="3.585492349998195" />
-      <entry key="S60" value="3.8379376706796102" />
-      <entry key="M2" value="4.64967482371607" />
-      <entry key="M5" value="9.055023939419032" />
-      <entry key="M10" value="15.569507094038016" />
-      <entry key="M15" value="24.213815348878963" />
-      <entry key="M30" value="62.92269500083072" />
-      <entry key="H1" value="143.94109893699343" />
-      <entry key="H2" value="274.70109587052997" />
-      <entry key="H4" value="479.4902312987093" />
-      <entry key="D1" value="1853.3170159262" />
-      <entry key="W1" value="3271.491002443199" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="1.6545014896030166E-217" />
+      <entry key="S2" value="6.378018320557454E-55" />
+      <entry key="S5" value="2.1361401033999963E-22" />
+      <entry key="S10" value="1.6434767237056406E-11" />
+      <entry key="S30" value="4.406835841636579E-4" />
+      <entry key="S60" value="0.059397835040964665" />
+      <entry key="M2" value="0.9620438614891474" />
+      <entry key="M5" value="5.656881262188697" />
+      <entry key="M10" value="10.53929733523143" />
+      <entry key="M15" value="13.673015030761482" />
+      <entry key="M30" value="26.348685463646866" />
+      <entry key="H1" value="75.23090869672598" />
+      <entry key="H2" value="192.0169956414217" />
+      <entry key="H4" value="400.29106385877145" />
+      <entry key="D1" value="1804.6538493419482" />
+      <entry key="W1" value="3276.875132654142" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0014198950364457" />
-      <entry key="MS500" value="1.2694332862609177" />
-      <entry key="S2" value="1.7204648744189606" />
-      <entry key="S5" value="1.8770919495420202" />
-      <entry key="S10" value="1.9365318896982289" />
-      <entry key="S30" value="1.98250218060786" />
-      <entry key="S60" value="2.109481849722513" />
-      <entry key="M2" value="2.915369803237529" />
-      <entry key="M5" value="6.612576420963371" />
-      <entry key="M10" value="11.787726396175671" />
-      <entry key="M15" value="16.314999690629506" />
-      <entry key="M30" value="28.83709576634934" />
-      <entry key="H1" value="50.902006205061454" />
-      <entry key="H2" value="88.27269690328644" />
-      <entry key="H4" value="155.472930617894" />
-      <entry key="D1" value="666.0971178250724" />
-      <entry key="W1" value="1199.6093662430303" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0000000000318574" />
+      <entry key="S30" value="1.0010224717935234" />
+      <entry key="S60" value="1.0952429127973224" />
+      <entry key="M2" value="2.010740405043338" />
+      <entry key="M5" value="5.390989294381635" />
+      <entry key="M10" value="8.380931837398226" />
+      <entry key="M15" value="10.29062638786019" />
+      <entry key="M30" value="16.807098484075215" />
+      <entry key="H1" value="34.44930984128712" />
+      <entry key="H2" value="71.34038320383264" />
+      <entry key="H4" value="140.11216954693984" />
+      <entry key="D1" value="658.8264626389436" />
+      <entry key="W1" value="1211.760955687485" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.0017725001449921019" />
-      <entry key="MS500" value="0.3111150770620301" />
-      <entry key="S2" value="1.8488988775367081" />
-      <entry key="S5" value="3.539665112636205" />
-      <entry key="S10" value="4.56133319614516" />
-      <entry key="S30" value="5.467580142081983" />
-      <entry key="S60" value="5.8903781883390085" />
-      <entry key="M2" value="7.516613710078831" />
-      <entry key="M5" value="15.611914281765449" />
-      <entry key="M10" value="27.307491409008552" />
-      <entry key="M15" value="40.484317749210405" />
-      <entry key="M30" value="91.72307780296232" />
-      <entry key="H1" value="194.81207995383988" />
-      <entry key="H2" value="362.9472113369468" />
-      <entry key="H4" value="634.9398832374698" />
-      <entry key="D1" value="2519.395381506826" />
-      <entry key="W1" value="4471.095455275756" />
+      <entry key="MS100" value="1.3118189031026303E-6" />
+      <entry key="MS500" value="0.0666154210042464" />
+      <entry key="S2" value="0.5080350714968509" />
+      <entry key="S5" value="0.7627065528789319" />
+      <entry key="S10" value="0.8733307236996525" />
+      <entry key="S30" value="0.9572880566149501" />
+      <entry key="S60" value="1.130763415977262" />
+      <entry key="M2" value="2.9527723933810925" />
+      <entry key="M5" value="11.027217366768708" />
+      <entry key="M10" value="18.904053881008107" />
+      <entry key="M15" value="23.949978368914504" />
+      <entry key="M30" value="43.1424267027889" />
+      <entry key="H1" value="109.66364360767255" />
+      <entry key="H2" value="263.3383254483966" />
+      <entry key="H4" value="540.3835399548374" />
+      <entry key="D1" value="2463.4620522957225" />
+      <entry key="W1" value="4488.631168139859" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -253,11 +268,11 @@
       </option>
       <method v="2" />
     </configuration>
-    <configuration name="Attach to Unity Editor" type="UNITY_DEBUG_RUN_CONFIGURATION" factoryName="Unity Debug" show_console_on_std_err="false" show_console_on_std_out="false" port="50000" address="localhost" useMixedMode="false" ignored-value-for-modified-check="21432">
+    <configuration name="Attach to Unity Editor" type="UNITY_DEBUG_RUN_CONFIGURATION" factoryName="Unity Debug" show_console_on_std_err="false" show_console_on_std_out="false" port="50000" address="localhost" useMixedMode="false" ignored-value-for-modified-check="40428">
       <option name="allowRunningInParallel" value="false" />
       <option name="coreClr" value="false" />
       <option name="listenPortForConnections" value="false" />
-      <option name="pid" value="21432" />
+      <option name="pid" value="40428" />
       <option name="projectPathOnTarget" />
       <option name="selectedOptions">
         <list />
@@ -316,7 +331,7 @@
       <workItem from="1796646118139" duration="12148000" />
       <workItem from="1796712565432" duration="12975000" />
       <workItem from="1796885622491" duration="4000" />
-      <workItem from="1797242444892" duration="1048000" />
+      <workItem from="1797242444892" duration="5815000" />
     </task>
     <servers />
   </component>
@@ -402,43 +417,30 @@
           <option name="timeStamp" value="43" />
         </line-breakpoint>
         <line-breakpoint enabled="true" type="DotNet Breakpoints">
-          <url>file://$PROJECT_DIR$/Assets/Scripts/Multiplayer/RaceManager.cs</url>
-          <line>244</line>
-          <properties documentPath="C:\Users\tuorp\Desktop\Unity\Toonracing\Assets\Scripts\Multiplayer\RaceManager.cs" containingFunctionPresentation="Method 'OnPlayerHitCheckpoint'">
+          <url>file://$PROJECT_DIR$/Assets/Scripts/UI/RaceUiManager.cs</url>
+          <line>139</line>
+          <properties documentPath="C:\Users\tuorp\Desktop\Unity\Toonracing\Assets\Scripts\UI\RaceUiManager.cs" containingFunctionPresentation="Method 'OnQuitButtonClicked'">
             <startOffsets>
-              <option value="9375" />
+              <option value="5141" />
             </startOffsets>
             <endOffsets>
-              <option value="9437" />
+              <option value="5201" />
             </endOffsets>
           </properties>
-          <option name="timeStamp" value="46" />
+          <option name="timeStamp" value="50" />
         </line-breakpoint>
         <line-breakpoint enabled="true" type="DotNet Breakpoints">
-          <url>file://$PROJECT_DIR$/Assets/Scripts/Game logic/DataManager.cs</url>
-          <line>165</line>
-          <properties documentPath="C:\Users\tuorp\Desktop\Unity\Toonracing\Assets\Scripts\Game logic\DataManager.cs" containingFunctionPresentation="Method 'GetPlayerData'">
+          <url>file://$PROJECT_DIR$/Assets/Scripts/UI/RaceUiManager.cs</url>
+          <line>67</line>
+          <properties documentPath="C:\Users\tuorp\Desktop\Unity\Toonracing\Assets\Scripts\UI\RaceUiManager.cs" containingFunctionPresentation="Method 'Update'">
             <startOffsets>
-              <option value="4786" />
+              <option value="2480" />
             </startOffsets>
             <endOffsets>
-              <option value="4835" />
+              <option value="2502" />
             </endOffsets>
           </properties>
-          <option name="timeStamp" value="47" />
-        </line-breakpoint>
-        <line-breakpoint enabled="true" type="DotNet Breakpoints">
-          <url>file://$PROJECT_DIR$/Assets/Scripts/Multiplayer/CreateAndJoinRooms.cs</url>
-          <line>113</line>
-          <properties documentPath="C:\Users\tuorp\Desktop\Unity\Toonracing\Assets\Scripts\Multiplayer\CreateAndJoinRooms.cs" containingFunctionPresentation="Method 'OnJoinedRoom'">
-            <startOffsets>
-              <option value="5080" />
-            </startOffsets>
-            <endOffsets>
-              <option value="5114" />
-            </endOffsets>
-          </properties>
-          <option name="timeStamp" value="49" />
+          <option name="timeStamp" value="51" />
         </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>

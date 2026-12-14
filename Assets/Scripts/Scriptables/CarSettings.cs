@@ -23,6 +23,7 @@ namespace Scriptables
         [Range(1, 5)] public int topSpeedStat;
         [Range(1, 5)] public int handlingStat;
         public DriveType driveType;
+        public Color carColor;
     
     }
 }

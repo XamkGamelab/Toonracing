@@ -17,6 +17,8 @@ namespace Multiplayer
         [SerializeField] private GameObject GameStartScreen;
         [SerializeField] private GameObject GameJoinedScreen;
         
+        [Header("Race Settings")]
+        public string raceSceneName = "Level1"; // Name of the scene to load for the race
         // Privates
         private PlayerListUIManager playerListUIManager;
         
@@ -122,7 +124,7 @@ namespace Multiplayer
                 return;
             Debug.Log("Starting the game...");
             PhotonNetwork.CurrentRoom.IsOpen = false; // Close the room to prevent new players from joining
-            PhotonNetwork.LoadLevel("Game");
+            PhotonNetwork.LoadLevel(raceSceneName); // Load the race scene for all players
         }
         
         // Photon callback registering 

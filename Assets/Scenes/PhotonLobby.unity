@@ -2562,6 +2562,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6890f5e540c1c7a4f86155d370040d87, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DataManager
+  Players: []
+  RaceResults: []
 --- !u!1 &1497651830
 GameObject:
   m_ObjectHideFlags: 0
@@ -3830,6 +3832,7 @@ MonoBehaviour:
   joinInputField: {fileID: 678704417}
   GameStartScreen: {fileID: 319862379}
   GameJoinedScreen: {fileID: 1654112374}
+  raceSceneName: Level 1
 --- !u!4 &2035422968
 Transform:
   m_ObjectHideFlags: 0
